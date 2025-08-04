@@ -1,59 +1,91 @@
-# CustomDirectives
+# 🧩 Angular Custom Directives Demo
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.1.8.
+This project demonstrates how to build and use custom Angular directives to enhance interactivity and accessibility. It includes four reusable directives that showcase common UI behaviors such as hover highlights, text transformation, outside click detection, and auto-focus.
 
-## Development server
+---
 
-To start a local development server, run:
+## 🎯 What I Built
+
+I developed the following reusable custom directives:
+
+* ✅ `HoverHighlightDirective`: Changes background color on hover
+* ✅ `TextTransformDirective`: Transforms text to upper or lowercase
+* ✅ `ClickOutsideDirective`: Detects clicks outside an element
+* ✅ `FocusOnDirective`: Automatically focuses an input element on load
+
+These directives are applied to simple HTML elements within a single component to illustrate their effect clearly and concisely.
+
+---
+
+## 💡 Key Features
+
+* Reusable directive selectors
+* Declarative and readable usage in templates
+* DOM manipulation via Angular's `Renderer2` and `ElementRef`
+* Clean separation of concerns
+* Fully typed with TypeScript
+
+---
+
+## 🧱 Technologies Used
+
+* Angular 19 (standalone component architecture)
+* TypeScript
+* Renderer2 & HostListener APIs
+* SCSS for styling
+
+---
+
+## 📸 Screenshot
+
+![Directive Demo Screenshot](public/screenshot.png)
+
+---
+
+## 📁 Project Structure
+
+```
+src/
+└── app/
+    ├── directives/
+    │   ├── hover-lighlight.directive.ts     # Highlight on hover
+    │   ├── text-transform.directive.ts      # Text casing transformation
+    │   ├── click-outside.directive.ts       # Detect clicks outside
+    │   └── focus-on.directive.ts            # Autofocus on init
+    ├── app.component.ts                    # Main component
+    ├── app.component.html                  # Directive usage example
+    └── app.component.scss                  # Clean layout styling
+```
+
+---
+
+## 🚀 Running the Project
+
+Install Angular CLI if you haven't:
 
 ```bash
+npm install -g @angular/cli
+```
+
+Install dependencies and serve:
+
+```bash
+npm install
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Visit `http://localhost:4200` to see the custom directives in action.
 
-## Code scaffolding
+---
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## 🧪 Want to Extend?
 
-```bash
-ng generate component component-name
-```
+You can extend this project with:
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+* Input/output binding for directive communication
+* Directive unit tests
+* Directive usage inside feature components or lazy-loaded modules
 
-```bash
-ng generate --help
-```
+---
 
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Happy coding! 🚀
